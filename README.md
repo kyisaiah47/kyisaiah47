@@ -1,6 +1,6 @@
 # Isaiah Kim
 
-Senior full-stack software engineer with 8 years building React, TypeScript, Node.js and Python products in fintech, government and startups. Open to senior and staff software engineering roles in full-stack, product engineering and applied AI in New York or remote.
+Senior / Staff full-stack software engineer with 8 years building React, TypeScript, Node.js and Python products in fintech, government and startups. Open to senior and staff software engineering roles in full-stack, product engineering and applied AI in New York or remote.
 
 **[LinkedIn](https://linkedin.com/in/kyisaiah47)** · **[Email](mailto:kyisaiah47@gmail.com)** · **[getopenhealth.org](https://getopenhealth.org)**
 
