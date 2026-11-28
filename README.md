@@ -15,6 +15,17 @@ I founded and built OpenHealth (getopenhealth.org) as its sole engineer. It turn
 - The models use public records to predict hospital procedure outcomes. Later held-out periods tested the models, and a public model card documents them.
 - I developed the system with parallel Claude Code and Codex agents behind tests, CI checks and fail-closed quality gates.
 
+### Permission Slips · An agentic workflow pattern for Claude Code and Codex
+
+<a href="https://github.com/kyisaiah47/permission-slips"><img src="./assets/permission-slips/permission-slips-banner.png" alt="Permission Slips: sudo for coding agents" width="100%"></a>
+
+I built Permission Slips for Claude Code and Codex. A permission slip grants one risky coding-agent action, such as a deploy, a database migration or a package publish. Only a prompt I type can issue a slip. The slip ends on a condition I name. I use Permission Slips to run OpenHealth with coding agents.
+
+- Two hooks share a ledger. The issue hook reads each prompt I submit and records any slip I typed. The check hook runs before every tool call. It denies a guarded call that holds no valid slip.
+- The model never writes the ledger. An agent cannot sign its own permission slip.
+
+**[github.com/kyisaiah47/permission-slips](https://github.com/kyisaiah47/permission-slips)**
+
 ### SS&C Technologies · Senior Software Engineer, Private Markets · 2023–2026
 
 I was the first web engineer in the Private Markets division.
