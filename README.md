@@ -26,34 +26,46 @@ I built Permission Slips for Claude Code and Codex. A permission slip grants one
 
 **[github.com/kyisaiah47/permission-slips](https://github.com/kyisaiah47/permission-slips)**
 
-### SS&C Technologies · Senior Software Engineer, Private Markets · 2023–2026
+### Off-screen VM browser · Browser access for Claude Code and Codex
 
-I was the first web engineer in the Private Markets division.
+<a href="https://github.com/kyisaiah47/off-screen-vm-browser"><img src="./assets/off-screen-vm-browser/off-screen-vm-browser-banner.png" alt="Off-screen VM browser" width="100%"></a>
 
-- Built an Azure DevOps platform that 30+ engineers use daily. Pipeline work per client went from about 10 minutes to 30 seconds.
-- Cut reporting development from 12 months to 2–3 months with AI-assisted code generation, for a platform that serves 2,000+ clients.
-- Set the division's web architecture standards with an Angular CLI scaffolder and a 36-component UI library.
+I built the off-screen VM browser for Claude Code and Codex. My agents drive a real, signed-in browser inside a virtual machine, so it never takes over my screen, steals focus, or plays sound. When a site shows a challenge, I open the VM window, clear it, and leave the browser running. I use it for all of OpenHealth's browser work.
 
-### DNA.inc · Senior Web Engineer · 2026
+- Agents attach to the browser through a loopback-only tunnel. A hook blocks agents from launching their own browser on my machine.
+- Agents borrow the browser and never own it. They close only the tabs they opened. A guard refuses any call that would wipe the signed-in sessions.
 
-- Owned the onboarding experience for a greenfield ads platform for a major US payments company, in React, TypeScript and a Node.js backend-for-frontend. Shipped 50+ tickets in the first three months.
+**[github.com/kyisaiah47/off-screen-vm-browser](https://github.com/kyisaiah47/off-screen-vm-browser)**
 
-### Earlier
+### /are-we-done-here · A session-completion skill for Claude Code and Codex
 
-- **Capital Technology Group** · React and Spring Boot features for uscis.gov, which serves millions of users.
-- **NoNameCharli** · Led three engineers and shipped a Next.js product with a live NFT mint.
-- **Visneta** · Led a year-long redesign of the company's Vue.js web app.
-- **Drexel University** · B.S. Computer Science, Cum Laude.
+<a href="https://github.com/kyisaiah47/are-we-done-here"><img src="./assets/are-we-done-here/are-we-done-here-banner.png" alt="/are-we-done-here" width="100%"></a>
 
-### Open source
+I built /are-we-done-here to answer the question I ask at the end of every session. It reads the whole session, not only the last task. It then closes the session or lists exactly what remains.
 
-Two tools I built are open source: [@gent](https://github.com/the-compound-labs/atgent), a CLI that runs a coding task you email to yourself through Codex or Claude Code on your own computer (Apache-2.0), and [Aircheck](https://github.com/the-compound-labs/aircheck), a review queue for social posts that agents scheduled (AGPL-3.0).
+- It lists every request, promise, failed test, and background job. It checks git status and unpushed commits in every repository the session touched.
+- When everything is done, it closes only the session in which it runs. When something remains, it prints a numbered list tied to the request it came from.
 
-### Awards
+**[github.com/kyisaiah47/are-we-done-here](https://github.com/kyisaiah47/are-we-done-here)**
 
-- 1st Place, Starknet Re{Solve} Hackathon 2025 · Bitcoin Unleashed track, Xverse Prize Pool · [BTCUSD](https://github.com/kyisaiah47/btcusd-stablecoin)
-- HackFS Finalist, ETHGlobal 2022 · Split Protocol, cross-token payment splitting
+### Commit on exit · A commit check for Claude Code and Codex
 
-### Stack
+<a href="https://github.com/kyisaiah47/commit-on-exit"><img src="./assets/commit-on-exit/commit-on-exit-banner.png" alt="Commit on exit" width="100%"></a>
 
-`TypeScript` · `React` · `Next.js` · `Angular` · `Vue` · `Node.js` · `Python` · `Java Spring Boot` · `Postgres` · `Supabase` · `DuckDB` · `BigQuery` · `Apache Airflow` · `dbt` · `Cloudflare Workers` · `AWS` · `Playwright` · `Claude Code` · `Codex` · `MCP`
+I built Commit on exit for Claude Code and Codex. A coding agent cannot end its session while its own changes are uncommitted or unpushed. It never touches anyone else's work. Several of my agents share checkouts, and this keeps each agent's work separate.
+
+- A Stop hook checks the session's own changes when it tries to end. A file counts only when this session wrote it during its own window.
+- It never resets, stashes, or force-pushes. An agent with a real reason to leave work behind must state that reason to me in its final message.
+
+**[github.com/kyisaiah47/commit-on-exit](https://github.com/kyisaiah47/commit-on-exit)**
+
+### Write-time routing · Prose routing for Claude Code and Codex
+
+<a href="https://github.com/kyisaiah47/write-time-routing"><img src="./assets/write-time-routing/write-time-routing-banner.png" alt="Write-time routing" width="100%"></a>
+
+I built write-time routing for Claude Code and Codex. A hook catches each file write, sends its new prose to a second model, and puts that model's version into the write before it lands. All of OpenHealth's public copy goes through it.
+
+- Only new prose travels. Text already in the file or in the replaced string stays where it is.
+- A fact lock keeps every number, name, and link. If the rewriter fails or times out, the original write goes through, and the agent is told.
+
+**[github.com/kyisaiah47/write-time-routing](https://github.com/kyisaiah47/write-time-routing)**
