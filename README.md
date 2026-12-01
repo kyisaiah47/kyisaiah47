@@ -69,3 +69,25 @@ I built write-time routing for Claude Code and Codex. A hook catches each file w
 - A fact lock keeps every number, name, and link. If the rewriter fails or times out, the original write goes through, and the agent is told.
 
 **[github.com/kyisaiah47/write-time-routing](https://github.com/kyisaiah47/write-time-routing)**
+
+### Session handoffs · Fresh interactive sessions across Claude Code and Codex
+
+<a href="https://github.com/kyisaiah47/session-handoffs"><img src="./assets/session-handoffs/session-handoffs-banner.png" alt="Session handoffs" width="100%"></a>
+
+I built Session handoffs for Claude Code and Codex. One command hands the current task to a fresh, interactive session of either agent in a new terminal, with the task written as a full prompt. I use it to move work from Claude Code to Codex and back. I also use it to start a clean session instead of a sub-agent or a compaction.
+
+- Four handoffs cover Claude to Claude, Claude to Codex, Codex to Codex and Codex to Claude.
+- Each handoff reserves its own id, so the same task cannot launch twice. Only a command I type starts a handoff.
+
+**[github.com/kyisaiah47/session-handoffs](https://github.com/kyisaiah47/session-handoffs)**
+
+### UI diffs · Annotated before and after visual changes
+
+<a href="https://github.com/kyisaiah47/ui-diffs"><img src="./assets/ui-diffs/ui-diffs-banner.png" alt="UI diffs" width="100%"></a>
+
+I built UI diffs for Claude Code and Codex. Agents show a code diff before a change counts. After every UI change, the agent now hands me an HTML page with before and after screenshots in two columns. The page includes numbered notes on what changed and why.
+
+- The skill captures the base revision and the working tree at desktop and phone sizes. It refuses a pair that shows no visible change.
+- A Stop hook keeps a session that edited UI files from ending until a current page exists and has been opened.
+
+**[github.com/kyisaiah47/ui-diffs](https://github.com/kyisaiah47/ui-diffs)**
