@@ -4,11 +4,11 @@ Senior / Staff full-stack software engineer with 8 years building React, TypeScr
 
 **[LinkedIn](https://linkedin.com/in/kyisaiah47)** · **[Email](mailto:kyisaiah47@gmail.com)** · **[getopenhealth.org](https://getopenhealth.org)**
 
-### OpenHealth · Staff Software Engineer & Founder · 2026–present
+### OpenHealth · An independent project · 2026–present
 
 <a href="https://getopenhealth.org"><img src="./assets/openhealth/openhealth-banner.jpg" alt="OpenHealth" width="100%"></a>
 
-I founded and built OpenHealth (getopenhealth.org) as its sole engineer. It turns CMS and state agency records into one free public page per US doctor and hospital, with procedure volume, hospital outcomes, federal exclusion checks and industry payments. It cites the source for every figure.
+I built OpenHealth (getopenhealth.org), an independent project, as its sole engineer. It turns CMS and state agency records into one free public page per US doctor and hospital, with procedure volume, hospital outcomes, federal exclusion checks and industry payments. It cites the source for every figure.
 
 - The stack uses Next.js, React and TypeScript on Cloudflare Workers, with Supabase Postgres behind a read proxy. It serves 100K+ server-rendered procedure and city pages.
 - A nightly Python pipeline on DuckDB and Parquet harvests federal and state public files, validates them against source contracts and publishes reviewed releases.
@@ -19,7 +19,7 @@ I founded and built OpenHealth (getopenhealth.org) as its sole engineer. It turn
 
 <a href="https://github.com/kyisaiah47/permission-slips"><img src="./assets/permission-slips/permission-slips-banner.png" alt="Permission Slips: sudo for coding agents" width="100%"></a>
 
-I built Permission Slips for Claude Code and Codex. A permission slip grants one risky coding-agent action, such as a deploy, a database migration or a package publish. Only a prompt I type can issue a slip. The slip ends on a condition I name. I use Permission Slips to run OpenHealth with coding agents.
+I built Permission Slips for Claude Code and Codex. A permission slip grants one risky coding-agent action, such as a deploy, a database migration or a package publish. Only a prompt I type can issue a slip. The slip ends on a condition I name. I used Permission Slips while building OpenHealth with coding agents.
 
 - Two hooks share a ledger. The issue hook reads each prompt I submit and records any slip I typed. The check hook runs before every tool call. It denies a guarded call that holds no valid slip.
 - The model never writes the ledger. An agent cannot sign its own permission slip.
