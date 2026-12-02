@@ -1,6 +1,6 @@
 # Isaiah Kim
 
-Senior / Staff full-stack software engineer with 8 years building React, TypeScript, Node.js and Python products in fintech, government and startups. Open to senior and staff software engineering roles in full-stack, product engineering and applied AI in New York or remote.
+Senior / Staff full-stack software engineer with five-plus years of experience building React, TypeScript, Node.js and Python products in fintech, government and startups. Open to senior and staff software engineering roles in full-stack, product engineering and applied AI in New York or remote.
 
 **[LinkedIn](https://linkedin.com/in/kyisaiah47)** · **[Email](mailto:kyisaiah47@gmail.com)** · **[getopenhealth.org](https://getopenhealth.org)**
 
@@ -10,7 +10,7 @@ Senior / Staff full-stack software engineer with 8 years building React, TypeScr
 
 I built OpenHealth (getopenhealth.org), an independent project, as its sole engineer. It turns CMS and state agency records into one free public page per US doctor and hospital, with procedure volume, hospital outcomes, federal exclusion checks and industry payments. It cites the source for every figure.
 
-- The stack uses Next.js, React and TypeScript on Cloudflare Workers, with Supabase Postgres behind a read proxy. It serves 100K+ server-rendered procedure and city pages.
+- The stack uses Next.js, React and TypeScript on Cloudflare Workers, with Supabase Postgres behind a read proxy. It serves 170K+ public pages with traceable sources for displayed figures.
 - A nightly Python pipeline on DuckDB and Parquet harvests federal and state public files, validates them against source contracts and publishes reviewed releases.
 - The models use public records to predict hospital procedure outcomes. Later held-out periods tested the models, and a public model card documents them.
 - I developed the system with parallel Claude Code and Codex agents behind tests, CI checks and fail-closed quality gates.
