@@ -2,7 +2,7 @@
 
 Senior / Staff full-stack software engineer with five-plus years of experience building React, TypeScript, Node.js and Python products in fintech, government and startups. Open to senior and staff software engineering roles in full-stack, product engineering and applied AI in New York or remote.
 
-**[LinkedIn](https://linkedin.com/in/kyisaiah47)** · **[Email](mailto:kyisaiah47@gmail.com)** · **[getopenhealth.org](https://getopenhealth.org)**
+**[LinkedIn](https://linkedin.com/in/kyisaiah47)** · **[Email](mailto:kyisaiah47@gmail.com)** · **[X](https://x.com/kyisaiah47)**
 
 ### OpenHealth · An independent project · 2026–present
 
@@ -14,6 +14,8 @@ I built OpenHealth (getopenhealth.org), an independent project, as its sole engi
 - A nightly Python pipeline on DuckDB and Parquet harvests federal and state public files, validates them against source contracts and publishes reviewed releases.
 - The models use public records to predict hospital procedure outcomes. Later held-out periods tested the models, and a public model card documents them.
 - I developed the system with parallel Claude Code and Codex agents behind tests, CI checks and fail-closed quality gates.
+
+**[getopenhealth.org](https://getopenhealth.org)**
 
 ### Permission Slips · An agentic workflow pattern for Claude Code and Codex
 
