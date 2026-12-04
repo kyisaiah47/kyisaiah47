@@ -6,7 +6,7 @@ Senior / Staff full-stack software engineer with 8 years building React, TypeScr
 
 ### OpenInjury · Founder · 2026–present
 
-<a href="https://openinjury.org"><img src="./assets/openinjury/openinjury-banner-li.png" alt="OpenInjury" width="100%"></a>
+<a href="https://openinjury.org"><img src="./assets/openinjury/openinjury-banner-li2.png" alt="OpenInjury" width="100%"></a>
 
 I founded and built OpenInjury (openinjury.org) as its sole engineer. OpenInjury is a free public lookup of the OSHA injury records that US worksites file, linked to 27 public sources. Every figure traces to its source file.
 
